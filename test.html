@@ -1,0 +1,419 @@
+<!-- 1-dars -->
+
+<h1>Eng latta sarlavka</h1>
+<h2>Sarlavha</h2>
+..
+<h6>eng kichigi</h6>
+
+<mark>Sariq fo'n</mark>
+<!-- tartiblangan ro'yhat -->
+<ol>                     <!-- ol ekranga chiqishi-->
+    <li>Kompyuter</li>     <!-- 1. Kompyuter-->
+    <li>Notebook</li>      <!-- 2. Notebook-->
+</ol>
+
+<!-- tartiblanmagan ro'yhat -->
+<ul>                       <!-- ul ekranga chiqishi-->
+    <li>Kompyuter</li>     <!-- • Kompyuter-->
+    <li>Notebook</li>      <!-- • Notebook-->
+</ul>
+
+<strong>Bu qalin shrift</strong>
+<b>Bu ham qalin shrift</b>
+
+<em>em - Qiya matn,</em>
+<i>i - Qiya matn</i>
+
+<!-- paragraf -->
+<p>Yangi qatordan yozish</p>
+<p>Paragraf</p>
+
+<!-- teg ichida, 3burcha qavsdan chiqmasdan yoziladigan narsalar attribut teb ataladi -->
+ <!-- masalan href, src, name, class, id, type va hk. -->
+
+<!--a tegi bu havola. hrefga - tugma bosilganda o'tiladigan manzil yoziladi -->
+<a href="https://kun.uz/">Kun.uzga o'tish</a>
+
+<!-- gorizontal chiziq -->
+<hr>
+
+<!--  -->
+
+<!-- img ning, alt attributi - rasm ochilmay qolganda, rasm o'rniga chiqadigan matn -->
+<!-- img ning, src attributiga - rasmning to'liq nomi yoziladi -->
+<img src="Computer-Types-1024x1024.png" alt="kompyuter rasmi" width="300px">
+
+<!-- action - jo'natish bosilganda sahifa qayerda o'tishi-->
+<form action="TEST.HTML">
+    <label for="ism">Ism: </label>
+    <!-- matn yoziladigan input -->
+    <input name="nomi" id="ism" type="text">
+
+    <!-- email yoziladigan input -->
+    Email <input name="mail" type="email">
+    <!-- parol yoziladigan input -->
+    Parol: <input name="parol" type="password">
+    <!-- faqat raqam yoziladigan input -->
+    Tel: <input name="tel" type="number">
+
+    <!-- variantlardan bittasini tanlanadigan input -->
+    <!-- bunday guruhda name bir xil bo'lsa, 1 tasi bosilganda boshqaasi o'chadi  -->
+    kompyuter <input value="Computer" name="quyosh" type="radio">
+    telefon <input value="Phone" name="quyosh" type="radio">
+    planshet <input value="Tablet" name="quyosh" type="radio">
+
+    <!-- variantlardan bir nechtasi tanlanadigan input (to'rtburchak) -->
+    kompyuter <input type="checkbox">
+    telefon <input type="checkbox">
+    planshet <input type="checkbox">
+
+    <!-- sana kiritadigan input (2012-01-01) -->
+    Tug'ilgan sana<input type="date">
+
+    <!-- vaqt kiritadigan input (15:30)-->
+    Vaqt: <input type="time">
+
+    <!-- file kiritadigan input -->
+    Rasmingizni yuklang: <input type="file">
+
+    <!-- reset turdagi tugma bosilganda barcha maydonlar ichi tozalanadi -->
+    <button type="reset">Tozalash</button>
+
+    <!-- submit bosilganda shu form ichidagi ma'lumotlar jo'natiladi -->
+    <button type="submit">Jo'natish</button>
+</form>
+
+
+<!-- 3-dars -->
+<!-- SAYTni semantik teglarga ajratgan holda to'g'ri yozish -->
+
+<body>
+    <!-- header tegi saytning eng yuqori qismidagi qism (profil qidirish va hk.) -->
+    <header>
+        <b>Kahoot!</b>
+        <input type="text" placeholder="Search public content">
+        <a href="">Upgrade</a>
+        <button>Download</button>
+        <img src="Computer-Types-1024x1024.png" width="30px" alt="">
+    </header>
+
+
+    <!-- aside tegida yon panel yoki reklamalar joylashadi-->
+    <aside>
+        <ul>
+            <li>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <a href="">Discover</a>
+            </li>
+            <li>
+                <a href="">Library</a>
+            </li>
+            <li>
+                <a href="">Access Pass</a>
+            </li>
+            <li>
+                <a href="">Kahootopia!</a>
+            </li>
+        </ul>
+    </aside>
+    <!-- main tegida boshqa hamma saytning asosiy contentlari joylashadi -->
+    <main>
+        <!-- section - erkrandagi katta bo'limlardan biri -->
+        <section>
+            <h3>Popular games</h3>
+            <article>
+                <a href="">
+                    <img src="../../8-sinf/home.jpg" width="150px" alt="">
+                </a>
+            </article>
+            <article>
+                <a href="">
+                    <img src="../../8-sinf/home.jpg" width="150px" alt="">
+                </a>
+            </article>
+        </section>
+        <section>
+            <h3>Teacher Toolbar</h3>
+
+            <article class="artic1">
+                <h4>Accuracy mode</h4>
+                <p>Bu yerda aniqlik darajasi</p>
+            </article>
+
+            <article class="artic1">
+                <h4>Language Learning</h4>
+                <p>Til bilish darajasi</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- footer tegida contack ma'lumotlari, sayt yaratuvchisi va hk. -->
+    <footer>
+        contack ma'lumotlari, sayt yaratuvchisi
+    </footer>
+</body>
+
+</html>
+
+<!-- 6-dars -->
+
+<head>
+    <!-- css kod yozishning 3 ta usuli bor inline, interline, external -->
+    <!--  css kod yozishning EXTERNAL usuli -->
+    <link rel="stylesheet" href="10-dars.css">
+
+    <!--  css kod yozishning INTERLINE usuli -->
+    <style>
+
+        /* 3 turdagi selectorlar (tanlash) mavjud
+            1) h1{} -       bu teg nomi bilan tanlash
+            2) .quyosh{} -  bu class nomi orqali tanlash
+            3) #bir -       bu id orqali tanlash
+        */
+
+        /* selector (h1 ...) - teg nomi orqali */
+        /* bu yerda h1-selector, color-property, black-value */
+        h1 {
+            /* matn rangi */
+            color: black;
+            /* teg orqa fo'ni rangi */
+            background-color: aqua; 
+            /* matn o'chami */
+            font-size: 20px;
+            /* matn shrifti */
+            font-family: 'Courier New', Courier, monospace;
+            /* matnni gorizontal joylashtirish (X o'qi bo'ylab) */
+            text-align: center;
+            /* matn qalinligi */
+            font-weight: 500;
+            /* matnni qiya qilish */
+            font-style: italic;
+             /* matn qatorlari orasigadi bo'sh joy */
+            line-height: 50px;
+           /* teg orqa foniga rasm joylash */
+            background-image: url('../../rasm.jpg');
+             /* fon rasmini takrorlanmasligi */
+            background-repeat: repeat;
+           /* fo'n rasmini o'lchami */
+            background-size: cover;
+            /* teg uzunligi (eni) o'lchami */
+            width: 50%;
+            /* teg bo'yi o'lchami*/
+            height: 500px;
+            /* dumaloq o'zgaruvchan rangli orqa fo'n */
+            background-image: radial-gradient(rgb(0, 0, 0), yellow);
+            
+
+            /* chiqiqli o'zgaruvchan rangli orqa fo'n */
+            background-image: linear-gradient(to top left, red, yellow, aqua);
+
+
+            /* aylana shaklidagi o'zgaruvchan rangli orqa fo'n */
+            background-image: conic-gradient(red, yellow, red);
+            /* teg soyasi */
+            box-shadow: 15px 20px black;
+            /* matn soyasi */
+            text-shadow: 15px 20px black;
+            /* bir tekis teg chetgi chegara chiqizig'i */
+            border: 5px solid green;
+            /* uzuk chiqiqli teg chetgi chegara chiqizig'i */
+            border: 5px dashed green;
+            /* nuqtali teg chetgi chegara chiqizig'i */
+            border: 5px dotted green;
+            /* ikki qavat teg chetgi chegara chiqizig'i */
+            border: 5px double green;
+            /* teg burchaklari aylanasi */
+            border-radius: 30px;
+            /* borderning faqat chiziq turi */
+            border-style: solid;
+            /* borderning faqat qalinligi */
+            border-width: 10px;
+            /* borderning faqat rangi */
+            border-color: blue;
+            
+            /* border-radiusning faqat yuqorgi o'ng burchak aylanasi */
+            border-top-right-radius: 0px;
+            border-bottom-left-radius: 0px;
+            /* borderning faqat ustki qismini dizayni */
+            border-top: 5px solid black;
+            /* borderning faqat pastgi qismini dizayni */
+            border-left: 15px solid black;
+            /* teg ichkasidagi 4 tomonidagi ochiq joy */
+            padding: 50px;
+            /* teg ichkasidagi chap tomonidagi ochiq joy */
+            padding-left: 50px;
+            /* teg ichkasidagi o'ng tomonidagi ochiq joy */
+            padding-right: 50px;
+            
+             /* teg tashqarisidagi 4 tomonidagi tomonidagi ochiq joy */
+            margin: 10px;
+            /* teg tashqarisidagi yuqori tomonidagi ochiq joy */
+            margin-top: 10px;
+            
+            /* block darajadagi teg, qatorni to'ldirib chiqadi, o'lcham o'zgartirish mumkin*/
+            display: block;
+            /* inline-block darajadagi teg, kichik bo'lib chiqadi, o'lcham o'zgartirish mumkin*/
+            display: inline-block;
+            /* inline darajadagi teg,kichik bo'lib chiqadi, o'lcham o'zgartib bo'lmaydi*/
+            display: inline;
+
+        }
+
+        /* qaysidir teg ustiga siqchqoncha borganida, {} ichidagi css kodlar ishga tushishi */
+        .bir:hover {
+            background-color: blue;
+            transform: rotate(360deg); /*rotate - tegni ma'lum gradusga aylantirish*/
+            transform: scale(1.2); /*rotate - tegni 1.2 marta kattalashtirish */ 
+        }
+
+        /* otaDiv classi ishlatilgan tegning ichidagi barcha div larni belgilash */
+        .otaDiv > div {
+            /* teg 1 holatdan boshqa holatga o'tganda o'zgarishni swkinlashtirish*/
+            transition: 1s;
+            /* flexbox yoki boxmodel deb nomlanadi, elementlarni joylashish taribini belgilaydi */
+            /* flex ishlatilganidan keyin pastdagi css xususiyatlarni ishlatish mumkin*/
+            display: flex;
+            flex-wrap: wrap;/*flex ekranga sig'magan elementni pastgi qatorga tushirish*/
+            justify-content: space-between; /*gorizontal yo'nalishda elementlar joylashuvi*/
+            align-content: center; /*align-content - vertikal yo'nalishda elementlar orasidagi masofa*/
+            align-content: space-between;
+            align-content: space-around;
+            
+            /*align-content - vertikal yo'nalishda elementlarni joylashtirish*/
+            align-items: center;
+            
+            /* elementlarni qator yoki ustun shaklida joylashtirish. odatiy qiymati row*/
+            flex-direction: row;
+            flex-direction: row-reverse;
+            flex-direction: column;
+            flex-direction: row
+        }
+    </style>
+</head>
+
+<body>
+    <!--  css kod yozishning INTERLINE usuli -->
+    <h1 style="color:red"></h1>
+</body>
+
+
+<!-- 10-dars -->
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+    <!-- ko'k rangli tugma rangi -->
+    <button class="btn btn-primary">ok</button>
+
+    <!-- yashil rangli tugma rangi -->
+    <a class="btn btn-success" href="#">Google saytiga o'tish</a>
+
+
+    <!-- table-bordered jadval chetida chiziq hosil qilish -->
+    <table class="table-bordered table table-hover table-striped">
+        <tr>
+            <td>Dasturlash</td>
+            <td>English</td>
+            <td>IT</td>
+        </tr>
+    </table>
+</body>
+
+<!-- 14-dars -->
+<!-- bootstrapdagi row classi grid tizimi bo'yicha qator yaratadi -->
+<div class="row">
+    <!-- col-* classlari turli ekranga moslashtiradi -->
+    <!-- * o'rniga xs, sm, lg, xl, xxl yozilishi mumkin -->
+    <div class="col-lg-6  col-sm-4 col-4">1</div>
+    <div class="col-lg-6  col-sm-4 col-4">2</div>
+    <div class="col-lg-12 col-sm-4 col-4">3</div>
+</div>
+
+<!-- yuklab olingan bootstrapni chaqirish -->
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+
+<!-- bootstrapni online (internet orqali) chaqirish -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- JavaScript fayllarni online chaqirish -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+<!-- iconka (icon) ni classi orqali chaqirish -->
+<span class="glyphicon glyphicon-download-alt rang"></span>
+
+<!-- svg (rangli iconka) ni faylini chiqarish -->
+<img src="python-svgrepo-com.svg" width="100px" alt="">
+
+
+
+ism: <input id="maydon" type="text">
+<!-- button ustiga siqqoncha bosilganda js dagi bajar() funksiyasi ishga tushadi -->
+<button onclick="bajar()"> ok </button>
+<h1 id="natija"></h1>
+
+<script>
+    function bajar() {
+        let yosh = document.getElementById('maydon').value
+        // if qavsi ichida true yoki false qiymat qaytaradigan shart yoziladi
+        if (yosh < 18) {
+            document.getElementById('natija').innerHTML = "Siz yoshsiz"
+        }
+        // agar if da false qiymat bo'lsa else ishga tushadi
+        else {
+            // html teg (element) ni id si bo'yicha tanlab olish
+            document.getElementById('natija').innerHTML = "Siz Kattasiz"
+        }
+    }
+</script>
+
+</body>
+
+<!-- 17-dars -->
+
+<body>
+    <script>
+        // son nomli o'garuvchi e'lon qilindi
+        let son = 5
+        son = 2 * 3
+        son = 5 / 2
+        son = 7 - 4
+        son = 5 + 3
+
+        let sonIkki = 6
+        // sonIkki o'zgaruvchisiga shu o'zgaruvchi kvadratini yuklash
+        sonIkki = sonIkki * sonIkki
+
+        let raqam = 15 //number
+        let matn = "Salom dunyo" //string
+        let shart = 5 > 6  // boolean true/false
+
+        // bitta o'zi, true bo'lsa bajariladi
+        if (raqam > 10) { // true/false
+            console.log("raqam 10 dan katta") /* browserda console oynasida ma'lumot chiqarish*/
+        }
+
+        // bitta o'zi, true bo'lsa bajariladi
+        if (raqam > 5) {
+            alert("raqam katta 5 dan") /* browser tepasida qalqib chiqadigan ogohlantirish oynasi */
+        }
+
+        // pastdagi 2 tasi 1 ta guruh, faqat 1 tasi ishga tushadi
+        if (raqam > 0) {
+            alert("raqam katta 0 dan")
+        }
+        else {
+            alert("raqam 0 da kichik")
+        }
+
+        // bu 4 tasi 1 ta guruh, faqat 1 tasi ishga tushadi
+        if (true) { }
+        else if (true) { }
+        else if (true) { }
+        else { }
+    </script>
+</body>
+
+</html>
